@@ -1,0 +1,93 @@
+[
+ {
+  "id": "alpenueberquerung",
+  "name": "Alpenüberquerung",
+  "region": "München bis Gardasee",
+  "text": "Von München über Achenpass und Brenner an den Gardasee, auf Landstraßen und ohne Autobahn.",
+  "days": [
+   {
+    "name": "München – Tegernsee",
+    "parts": 3
+   },
+   {
+    "name": "Tegernsee – Schwaz",
+    "parts": 3
+   },
+   {
+    "name": "Schwaz – Brenner",
+    "parts": 3
+   },
+   {
+    "name": "Brenner – Klausen",
+    "parts": 2
+   },
+   {
+    "name": "Klausen – Kalterer See",
+    "parts": 2
+   },
+   {
+    "name": "Kalterer See – Trient",
+    "parts": 2
+   },
+   {
+    "name": "Trient – Torbole",
+    "parts": 2
+   }
+  ],
+  "parts": [
+   {
+    "id": "alpen-01"
+   },
+   {
+    "id": "alpen-02"
+   },
+   {
+    "id": "alpen-03"
+   },
+   {
+    "id": "alpen-04"
+   },
+   {
+    "id": "alpen-05"
+   },
+   {
+    "id": "alpen-06"
+   },
+   {
+    "id": "alpen-07"
+   },
+   {
+    "id": "alpen-08"
+   },
+   {
+    "id": "alpen-09"
+   },
+   {
+    "id": "alpen-10"
+   },
+   {
+    "id": "alpen-11"
+   },
+   {
+    "id": "alpen-12"
+   },
+   {
+    "id": "alpen-13"
+   },
+   {
+    "id": "alpen-14"
+   },
+   {
+    "id": "alpen-15"
+   },
+   {
+    "id": "alpen-16"
+   },
+   {
+    "id": "alpen-17"
+   }
+  ],
+  "length": 389820,
+  "ascent": 3308
+ }
+]

@@ -1,13 +1,20 @@
 # VeloPanorama: Streckendaten selbst erzeugen
 
 Die Strecken der App [VeloPanorama](https://velopanorama.app) sind aus offenen Geodaten gebaut.
-Hier steht das Verfahren samt Bezugsquellen, mit dem sich die Streckendatenbank erzeugen lässt
-(ODbL 1.0, Abschnitt 4.6 b). Die erzeugten Daten stehen unter der ODbL, siehe [LICENSE](LICENSE).
+Hier liegen die fertigen Streckendaten, wie die App sie ausliefert, und das Verfahren samt Bezugsquellen,
+mit dem sie entstehen (ODbL 1.0, Abschnitte 4.6 und 4.7 b). Die Daten stehen unter der ODbL, siehe [LICENSE](LICENSE).
 
-*English: this repository contains the method and sources used to derive the route database of the
-VeloPanorama app from OpenStreetMap and elevation data. The derived data is licensed under the ODbL 1.0.*
+*English: this repository contains the route database of the VeloPanorama app, derived from OpenStreetMap
+and elevation data, together with the method and sources used to build it. The data is licensed under the ODbL 1.0.*
 
-## Ausführen
+## Fertige Daten
+
+Ohne Verschlüsselung oder andere Sperren:
+
+- [App/Resources/Routes](App/Resources/Routes): Strecken
+- [App/Resources/Tours](App/Resources/Tours): Etappen der Mehrtages-Touren
+
+## Selbst erzeugen
 
 ```bash
 python3 -m venv venv && venv/bin/pip install -r requirements.txt

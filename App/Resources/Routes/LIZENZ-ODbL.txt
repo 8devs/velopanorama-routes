@@ -1,0 +1,6 @@
+Streckendaten von VeloPanorama (.json und .terrain in diesem Ordner)
+
+Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Enthält Informationen aus OpenStreetMap, die hier unter der ODbL bereitgestellt werden.
+© OpenStreetMap-Mitwirkende: https://www.openstreetmap.org/copyright
+Verfahren und Bezugsquellen: https://github.com/8devs/velopanorama-routes
