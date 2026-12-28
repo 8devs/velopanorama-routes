@@ -1,0 +1,16 @@
+Streckendaten (die von Tools/build_routes.py erzeugten Dateien, auch wie sie in der
+App VeloPanorama ausgeliefert werden):
+
+Open Database License (ODbL) 1.0
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Enthält Informationen aus OpenStreetMap, die hier unter der Open Database License
+(ODbL) bereitgestellt werden. © OpenStreetMap-Mitwirkende,
+https://www.openstreetmap.org/copyright
+Für die Höhendaten gelten zusätzlich die Quellenangaben in README.md.
+
+Skripte und Streckendefinitionen (Tools/):
+
+© 8devs GmbH. Du darfst sie kostenlos nutzen, kopieren und anpassen, um die
+Streckendaten nachzubauen, zu prüfen oder unter den Bedingungen der ODbL
+weiterzuverwenden. Ohne Gewähr.

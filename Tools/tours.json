@@ -1,0 +1,262 @@
+[
+ {
+  "id": "alpenueberquerung",
+  "name": "Alpenüberquerung",
+  "region": "München bis Gardasee",
+  "text": "Von München über Achenpass und Brenner an den Gardasee, auf Landstraßen und ohne Autobahn.",
+  "via": [
+   [11.56519, 48.09905],
+   [11.52532, 48.0412],
+   [11.51417, 48.00468],
+   [11.50854, 47.92291],
+   [11.59562, 47.84997],
+   [11.67336, 47.77102],
+   [11.73862, 47.74791],
+   [11.75696, 47.70857],
+   [11.74489, 47.64289],
+   [11.6365, 47.59828],
+   [11.7087, 47.52741],
+   [11.71483, 47.46016],
+   [11.75635, 47.42056],
+   [11.78331, 47.40593],
+   [11.77079, 47.38293],
+   [11.70696, 47.34636],
+   [11.64709, 47.30713],
+   [11.5972, 47.29187],
+   [11.5641, 47.28698],
+   [11.49978, 47.2788],
+   [11.43041, 47.27544],
+   [11.39352, 47.24717],
+   [11.39721, 47.2016],
+   [11.45302, 47.13],
+   [11.46681, 47.09214],
+   [11.48065, 47.03951],
+   [11.50101, 46.99662],
+   [11.44558, 46.93858],
+   [11.43762, 46.89051],
+   [11.51681, 46.85396],
+   [11.61197, 46.78699],
+   [11.63987, 46.74054],
+   [11.56623, 46.64091],
+   [11.52874, 46.59702],
+   [11.49145, 46.53336],
+   [11.43354, 46.49372],
+   [11.39377, 46.4947],
+   [11.33686, 46.49527],
+   [11.29401, 46.4714],
+   [11.24779, 46.41292],
+   [11.25391, 46.37916],
+   [11.2562, 46.3341],
+   [11.21229, 46.28869],
+   [11.20625, 46.23895],
+   [11.13319, 46.19552],
+   [11.10818, 46.14006],
+   [11.11242, 46.04274],
+   [11.10586, 46.01732],
+   [11.09169, 45.96664],
+   [11.07544, 45.92812],
+   [11.0118, 45.88677],
+   [10.97428, 45.8512],
+   [10.91911, 45.85963],
+   [10.87623, 45.87067]
+  ],
+  "days": [
+   {
+    "name": "München – Tegernsee",
+    "parts": 3
+   },
+   {
+    "name": "Tegernsee – Schwaz",
+    "parts": 3
+   },
+   {
+    "name": "Schwaz – Brenner",
+    "parts": 3
+   },
+   {
+    "name": "Brenner – Klausen",
+    "parts": 2
+   },
+   {
+    "name": "Klausen – Kalterer See",
+    "parts": 2
+   },
+   {
+    "name": "Kalterer See – Trient",
+    "parts": 2
+   },
+   {
+    "name": "Trient – Torbole",
+    "parts": 2
+   }
+  ],
+  "parts": [
+   {
+    "id": "alpen-01",
+    "name": "München – Egling",
+    "region": "Oberbayern, Deutschland",
+    "theme": "alpen",
+    "landscape": "tiles",
+    "text": "Aus dem Münchner Süden über Grünwald und Straßlach auf der Hochfläche über der Isar.",
+    "end": [11.50894, 47.92247]
+   },
+   {
+    "id": "alpen-02",
+    "name": "Egling – Sachsenkam",
+    "region": "Oberbayern, Deutschland",
+    "theme": "alpen",
+    "landscape": "tiles",
+    "text": "Durch Wiesen, Wälder und Weiler des Oberlands, am Horizont stehen schon die Berge.",
+    "end": [11.57324, 47.77102]
+   },
+   {
+    "id": "alpen-03",
+    "name": "Sachsenkam – Tegernsee",
+    "region": "Oberbayern, Deutschland",
+    "theme": "alpen",
+    "landscape": "tiles",
+    "text": "Über Waakirchen nach Gmund und am Ostufer entlang nach Tegernsee.",
+    "end": [11.75296, 47.70923]
+   },
+   {
+    "id": "alpen-04",
+    "name": "Tegernsee – Achenpass",
+    "region": "Oberbayern, Deutschland",
+    "theme": "alpen",
+    "landscape": "tiles",
+    "text": "Durch Rottach und Kreuth in die Berge und über den ersten Pass nach Tirol.",
+    "end": [11.63703, 47.5825],
+    "passes": [
+     {
+      "name": "Achenpass\n941 m",
+      "lon": 11.63591,
+      "lat": 47.60459
+     }
+    ]
+   },
+   {
+    "id": "alpen-05",
+    "name": "Achenpass – Achensee",
+    "region": "Tirol, Österreich",
+    "theme": "alpen",
+    "landscape": "tiles",
+    "text": "Durch Achenkirch und am Ufer des Achensees entlang, mit dem Rofan über dem Wasser.",
+    "end": [11.74183, 47.4294]
+   },
+   {
+    "id": "alpen-06",
+    "name": "Achensee – Schwaz",
+    "region": "Tirol, Österreich",
+    "theme": "alpen",
+    "landscape": "tiles",
+    "text": "Die Kanzelkehre hinunter ins Inntal und durch die Dörfer am Südufer nach Schwaz.",
+    "end": [11.70721, 47.34444]
+   },
+   {
+    "id": "alpen-07",
+    "name": "Schwaz – Innsbruck",
+    "region": "Tirol, Österreich",
+    "theme": "alpen",
+    "landscape": "tiles",
+    "text": "Flach durch das Inntal über Wattens und Hall, links die Tuxer Alpen, rechts das Karwendel.",
+    "end": [11.42656, 47.27634]
+   },
+   {
+    "id": "alpen-08",
+    "name": "Innsbruck – Matrei",
+    "region": "Tirol, Österreich",
+    "theme": "alpen",
+    "landscape": "tiles",
+    "text": "Am Bergisel hinauf auf die alte Brennerstraße, hoch über der Schlucht der Sill.",
+    "end": [11.44611, 47.15111]
+   },
+   {
+    "id": "alpen-09",
+    "name": "Matrei – Brenner",
+    "region": "Tirol, Österreich",
+    "theme": "alpen",
+    "landscape": "tiles",
+    "text": "Durch das Wipptal über Steinach und Gries auf den Brennerpass.",
+    "end": [11.50001, 46.99517],
+    "passes": [
+     {
+      "name": "Brennerpass\n1370 m",
+      "lon": 11.5067,
+      "lat": 47.0074
+     }
+    ]
+   },
+   {
+    "id": "alpen-10",
+    "name": "Brenner – Mauls",
+    "region": "Südtirol, Italien",
+    "theme": "alpen",
+    "landscape": "tinitaly",
+    "text": "Lange Abfahrt nach Gossensass und Sterzing, dann flach durch das Eisacktal.",
+    "end": [11.53979, 46.81737]
+   },
+   {
+    "id": "alpen-11",
+    "name": "Mauls – Klausen",
+    "region": "Südtirol, Italien",
+    "theme": "alpen",
+    "landscape": "tinitaly",
+    "text": "An der Franzensfeste vorbei nach Brixen und weiter nach Klausen unter dem Kloster Säben.",
+    "end": [11.56224, 46.63922]
+   },
+   {
+    "id": "alpen-12",
+    "name": "Klausen – Bozen",
+    "region": "Südtirol, Italien",
+    "theme": "alpen",
+    "landscape": "tinitaly",
+    "text": "Durch die enge Schlucht des Eisacks, die Wände rücken bis an die Straße.",
+    "end": [11.41813, 46.49021]
+   },
+   {
+    "id": "alpen-13",
+    "name": "Bozen – Kalterer See",
+    "region": "Südtirol, Italien",
+    "theme": "etschtal",
+    "landscape": "tinitaly",
+    "text": "Durch Bozen und auf der Weinstraße über Eppan und Kaltern zum See.",
+    "end": [11.25191, 46.37243]
+   },
+   {
+    "id": "alpen-14",
+    "name": "Kalterer See – Salurn",
+    "region": "Südtirol, Italien",
+    "theme": "etschtal",
+    "landscape": "tinitaly",
+    "text": "Über Tramin und Margreid zwischen Reben und Apfelbäumen bis zur Salurner Klause.",
+    "end": [11.16874, 46.22628]
+   },
+   {
+    "id": "alpen-15",
+    "name": "Salurn – Trient",
+    "region": "Trentino, Italien",
+    "theme": "etschtal",
+    "landscape": "tinitaly",
+    "text": "Durch das breite Etschtal über San Michele und Lavis nach Trient.",
+    "end": [11.11406, 46.03777]
+   },
+   {
+    "id": "alpen-16",
+    "name": "Trient – Isera",
+    "region": "Trentino, Italien",
+    "theme": "etschtal",
+    "landscape": "tinitaly",
+    "text": "Auf der rechten Seite der Etsch von Dorf zu Dorf, gegenüber liegt Rovereto.",
+    "end": [11.02361, 45.90391]
+   },
+   {
+    "id": "alpen-17",
+    "name": "Isera – Torbole",
+    "region": "Trentino, Italien",
+    "theme": "garda",
+    "landscape": "tinitaly",
+    "text": "Über Mori und Loppio, dann öffnet sich hinter Nago der Blick auf den Gardasee."
+   }
+  ]
+ }
+]

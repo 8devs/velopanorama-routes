@@ -1,0 +1,1869 @@
+[
+ {
+  "id": "garda-uferstrasse",
+  "name": "Garda – Lazise",
+  "region": "Gardasee, Italien",
+  "theme": "garda",
+  "via": [
+   [
+    10.709,
+    45.5745
+   ],
+   [
+    10.7208,
+    45.548
+   ],
+   [
+    10.7325,
+    45.505
+   ]
+  ],
+  "videos": [
+   "fSXP6su6o6s",
+   "Tgx3Gkfo1Ys",
+   "sutryzdtxSE"
+  ],
+  "text": "Flaches Einrollen am Ostufer, durch Bardolino bis zur Burg von Lazise.",
+  "max_grade": 4,
+  "smooth": 120
+ },
+ {
+  "id": "garda-gardesana",
+  "name": "Gardesana: Torbole – Malcesine",
+  "region": "Gardasee, Italien",
+  "theme": "garda",
+  "via": [
+   [
+    10.8757,
+    45.87
+   ],
+   [
+    10.808,
+    45.764
+   ]
+  ],
+  "videos": [
+   "wx5Kw2mR2kE",
+   "sutryzdtxSE"
+  ],
+  "text": "Direkt zwischen Seeufer und den Felswänden des Monte Baldo nach Süden.",
+  "max_grade": 4.5,
+  "smooth": 130
+ },
+ {
+  "id": "garda-tenno",
+  "name": "Riva – Lago di Tenno",
+  "region": "Gardasee, Italien",
+  "theme": "garda",
+  "via": [
+   [
+    10.84,
+    45.886
+   ],
+   [
+    10.833,
+    45.919
+   ],
+   [
+    10.816,
+    45.937
+   ]
+  ],
+  "videos": [
+   "P732wxeLlW8"
+  ],
+  "text": "Serpentinen über den Nordzipfel des Sees bis zum türkisen Bergsee.",
+  "max_grade": 10,
+  "smooth": 80
+ },
+ {
+  "id": "oahu-diamondhead",
+  "name": "Diamond Head Loop",
+  "region": "Oahu, Hawaii",
+  "theme": "hawaii",
+  "via": [
+   [
+    -157.81693,
+    21.25805
+   ],
+   [
+    -157.79939,
+    21.26722
+   ],
+   [
+    -157.81319,
+    21.26905
+   ],
+   [
+    -157.81748,
+    21.26506
+   ]
+  ],
+  "videos": [
+   "pNZa7853QAE",
+   "d__AlDxwWAQ"
+  ],
+  "text": "Kurze Runde um den Vulkankrater am Rand von Waikiki.",
+  "max_grade": 6,
+  "smooth": 90,
+  "loop": true,
+  "profile": "bike"
+ },
+ {
+  "id": "oahu-makapuu",
+  "name": "Hawaii Kai – Makapuʻu – Waimānalo",
+  "region": "Oahu, Hawaii",
+  "theme": "hawaii",
+  "via": [
+   [
+    -157.703,
+    21.279
+   ],
+   [
+    -157.706,
+    21.342
+   ]
+  ],
+  "videos": [
+   "4PBwnIw0TBs"
+  ],
+  "text": "Lavaklippen, Blowhole und der Blick vom Makapuʻu auf die Inseln.",
+  "max_grade": 7,
+  "smooth": 90
+ },
+ {
+  "id": "maui-hana",
+  "name": "Road to Hāna: Kailua – Keʻanae",
+  "region": "Maui, Hawaii",
+  "theme": "hawaii",
+  "via": [
+   [
+    -156.215,
+    20.893
+   ],
+   [
+    -156.144,
+    20.856
+   ]
+  ],
+  "videos": [
+   "cXXP1YUwBis",
+   "TGCwBVFKD74"
+  ],
+  "text": "Kurve um Kurve durch den Regenwald hoch über dem Pazifik.",
+  "max_grade": 8,
+  "smooth": 90
+ },
+ {
+  "id": "maui-west",
+  "name": "West-Maui: Nākālele – Kahakuloa",
+  "region": "Maui, Hawaii",
+  "theme": "hawaii",
+  "via": [
+   [
+    -156.588,
+    21.024
+   ],
+   [
+    -156.554,
+    20.996
+   ]
+  ],
+  "videos": [
+   "P8hENElUNYw"
+  ],
+  "text": "Die wilde Nordküste bis Kahakuloa. Einspurig, steil und fast ohne Verkehr.",
+  "max_grade": 11,
+  "smooth": 80
+ },
+ {
+  "id": "kauai-nordkueste",
+  "name": "Hanalei – Hāʻena",
+  "region": "Kauaʻi, Hawaii",
+  "theme": "hawaii",
+  "via": [
+   [
+    -159.498,
+    22.205
+   ],
+   [
+    -159.545,
+    22.219
+   ],
+   [
+    -159.58,
+    22.22
+   ]
+  ],
+  "videos": [
+   "P-MfLkNq63A"
+  ],
+  "text": "Bucht an Bucht unter grünen Steilwänden bis kurz vor die Nā-Pali-Küste.",
+  "max_grade": 6.5,
+  "smooth": 110
+ },
+ {
+  "id": "mallorca-formentor",
+  "name": "Port de Pollença – Cap Formentor",
+  "region": "Mallorca, Spanien",
+  "theme": "mediterran",
+  "via": [
+   [
+    3.083,
+    39.906
+   ],
+   [
+    3.212,
+    39.961
+   ]
+  ],
+  "videos": [
+   "aTEK2A4JXe0",
+   "vuidK_HTmgA"
+  ],
+  "text": "Der Klassiker: Mirador, Pinienwälder und der Leuchtturm am Ende der Insel.",
+  "max_grade": 9,
+  "smooth": 90
+ },
+ {
+  "id": "mallorca-sacalobra",
+  "name": "Sa Calobra",
+  "region": "Mallorca, Spanien",
+  "theme": "mediterran",
+  "via": [
+   [
+    2.803,
+    39.8495
+   ],
+   [
+    2.8172,
+    39.8265
+   ]
+  ],
+  "videos": [
+   "jPFZJ1oQgyQ",
+   "lGyNEXx7a5s"
+  ],
+  "text": "Vom Meer durch 26 Kehren zum Coll dels Reis. Der Anstieg der Insel.",
+  "max_grade": 10,
+  "smooth": 90
+ },
+ {
+  "id": "lanzarote-feuerberge",
+  "name": "Yaiza – Feuerberge – Mancha Blanca",
+  "region": "Lanzarote, Spanien",
+  "theme": "vulkan",
+  "via": [
+   [
+    -13.765,
+    28.956
+   ],
+   [
+    -13.748,
+    28.996
+   ],
+   [
+    -13.688,
+    29.042
+   ]
+  ],
+  "videos": [
+   "sqXvYy4VMWo"
+  ],
+  "text": "Schnurgerade durch die schwarzen Lavafelder des Timanfaya.",
+  "max_grade": 7,
+  "smooth": 90
+ },
+ {
+  "id": "korsika-calanques",
+  "name": "Porto – Calanques de Piana",
+  "region": "Korsika, Frankreich",
+  "theme": "rotfels",
+  "via": [
+   [
+    8.7,
+    42.265
+   ],
+   [
+    8.637,
+    42.24
+   ]
+  ],
+  "videos": [
+   "x-GXtk_SeDM"
+  ],
+  "text": "Gleichmäßiger Anstieg zwischen roten Granitnadeln, 400 Meter über dem Golf.",
+  "max_grade": 8,
+  "smooth": 100
+ },
+ {
+  "id": "kapstadt-chapmans",
+  "name": "Chapman’s Peak Drive",
+  "region": "Kapstadt, Südafrika",
+  "theme": "kap",
+  "via": [
+   [
+    18.356,
+    -34.048
+   ],
+   [
+    18.356,
+    -34.088
+   ],
+   [
+    18.373,
+    -34.109
+   ]
+  ],
+  "videos": [
+   "hhbocjy-9es",
+   "X610nFfPYvg"
+  ],
+  "text": "In den Fels gehauene Küstenstraße zwischen Hout Bay und Noordhoek.",
+  "max_grade": 7,
+  "smooth": 110
+ },
+ {
+  "id": "lofoten-reine",
+  "name": "Hamnøy – Reine – Å",
+  "region": "Lofoten, Norwegen",
+  "theme": "norden",
+  "via": [
+   [
+    13.133,
+    67.948
+   ],
+   [
+    12.985,
+    67.88
+   ]
+  ],
+  "videos": [
+   "PpfEQIXsb04"
+  ],
+  "text": "Von Insel zu Insel, rote Fischerhütten unter senkrechten Granitwänden.",
+  "max_grade": 5,
+  "smooth": 130
+ },
+ {
+  "id": "yosemite-valley",
+  "name": "Yosemite Valley Loop",
+  "region": "Yosemite, Kalifornien",
+  "theme": "yosemite",
+  "via": [
+   [
+    -119.6522534,
+    37.7175489
+   ],
+   [
+    -119.5750787,
+    37.7392422
+   ],
+   [
+    -119.5972178,
+    37.7457093
+   ],
+   [
+    -119.6337827,
+    37.7242493
+   ],
+   [
+    -119.65031,
+    37.72187
+   ]
+  ],
+  "loop": true,
+  "videos": [
+   "4gejZP5EjkA",
+   "Rl-bozNhOeM"
+  ],
+  "text": "Auf dem Southside Drive unter Cathedral Rocks und Sentinel Rock talaufwärts, auf dem Northside Drive an Yosemite Falls und El Capitan vorbei zurück.",
+  "max_grade": 5,
+  "smooth": 100,
+  "near_min": 16500,
+  "landmarks": 4000,
+  "landscape": "usgs",
+  "river": "Merced River",
+  "vistas": [
+   {"name": "Bridalveil Fall", "from": 19700, "to": 20060, "lon": -119.6467, "lat": 37.7168},
+   {"name": "El Capitan", "from": 19480, "to": 19640, "lon": -119.6365, "lat": 37.7295},
+   {"name": "El Capitan", "from": 14060, "to": 14340, "lon": -119.6365, "lat": 37.7295},
+   {"name": "Sentinel Rock", "from": 2040, "to": 2560, "lon": -119.5935, "lat": 37.729},
+   {"name": "Yosemite Falls", "from": 4480, "to": 4620, "lon": -119.5968, "lat": 37.757},
+   {"name": "Yosemite Falls", "from": 8900, "to": 9080, "lon": -119.5968, "lat": 37.757},
+   {"name": "Half Dome", "from": 7960, "to": 8260, "lon": -119.5355, "lat": 37.747},
+   {"name": "Three Brothers", "from": 10340, "to": 10520, "lon": -119.615, "lat": 37.7424},
+   {"name": "Cathedral Spires", "from": 12460, "to": 12980, "lon": -119.631, "lat": 37.7115},
+   {"name": "North Dome", "from": 5660, "to": 5960, "lon": -119.5599, "lat": 37.7568}
+  ],
+  "widths": {"Yosemite Creek": 9, "Bridalveil Creek": 7, "Sentinel Creek": 4.5}
+ },
+ {
+  "id": "yosemite-tioga",
+  "name": "Tioga Road: Tuolumne Meadows – Olmsted Point",
+  "region": "Yosemite, Kalifornien",
+  "theme": "yosemite",
+  "via": [
+   [
+    -119.3594,
+    37.8737
+   ],
+   [
+    -119.4612,
+    37.8317
+   ],
+   [
+    -119.484,
+    37.8113
+   ]
+  ],
+  "videos": [
+   "VB39EN9upsg"
+  ],
+  "text": "Über die Hochebene von Tuolumne Meadows, am Ufer des Tenaya Lake entlang und hinauf zum Blick auf den Half Dome.",
+  "max_grade": 8,
+  "smooth": 100,
+  "landmarks": 5000,
+  "landscape": "usgs",
+  "river": "Tuolumne River",
+  "widths": {"Tenaya Creek": 6, "Cathedral Creek": 5, "Budd Creek": 4.5}
+ },
+ {
+  "id": "walchensee-runde",
+  "name": "Walchensee-Runde",
+  "region": "Oberbayern, Deutschland",
+  "theme": "alpen",
+  "via": [
+   [
+    11.3074902,
+    47.5854464
+   ],
+   [
+    11.3386,
+    47.6133
+   ],
+   [
+    11.3706,
+    47.6073
+   ],
+   [
+    11.394,
+    47.5848
+   ],
+   [
+    11.35,
+    47.576
+   ]
+  ],
+  "loop": true,
+  "profile": "bike",
+  "lake_level": 801.0,
+  "videos": [
+   "XDdMpacf6nY",
+   "oqKQRo_jya8"
+  ],
+  "text": "Einmal um den See: Bundesstraße am Westufer, Urfeld, Sachenbach, Niedernach und die Mautstraße am Südufer.",
+  "max_grade": 9,
+  "smooth": 90,
+  "landmarks": 1500,
+  "landscape": "tiles",
+  "sights": [
+   {"kind": "church", "name": "St. Jakob", "lon": 11.314398, "lat": 47.588556, "turn": -23, "size": [19.4, 8.6], "tower": 19, "top": "onion"},
+   {"kind": "church", "name": "St. Ulrich", "lon": 11.312257, "lat": 47.589629, "turn": -22, "size": [28.9, 18.9], "tower": 28, "top": "onion"},
+   {"kind": "church", "name": "Kapelle", "lon": 11.343989, "lat": 47.616218, "turn": 24, "size": [7.4, 6.4], "tower": 9, "top": "spire"}
+  ]
+ },
+ {
+  "id": "bled-see",
+  "name": "Bleder See",
+  "region": "Oberkrain, Slowenien",
+  "theme": "alpen",
+  "via": [
+   [
+    14.10738,
+    46.36539
+   ],
+   [
+    14.0931,
+    46.3577
+   ],
+   [
+    14.0817,
+    46.3625
+   ],
+   [
+    14.08768,
+    46.36806
+   ],
+   [
+    14.09232,
+    46.36735
+   ],
+   [
+    14.09792,
+    46.3686
+   ],
+   [
+    14.108,
+    46.369
+   ]
+  ],
+  "loop": true,
+  "profile": "bike",
+  "lake_level": 474.7,
+  "videos": [
+   "E3vwYuI_yn8"
+  ],
+  "text": "Kurze Runde am Ufer mit Blick auf die Insel mit der Wallfahrtskirche und die Burg auf dem Felsen. Am Nordufer auf der für Räder freigegebenen Promenade.",
+  "max_grade": 8,
+  "smooth": 60,
+  "landmarks": 800,
+  "landscape": "tiles",
+  "sights": [
+   {"kind": "church", "name": "sv. Martin", "lon": 14.104411, "lat": 46.370485, "turn": -10, "size": [40.3, 24.5], "tower": 56, "top": "spire"},
+   {"kind": "church", "name": "Marija na jezeru", "lon": 14.090148, "lat": 46.36246, "turn": -13, "size": [29.3, 19.1], "tower": 0, "top": "none", "ground": 490.5, "apron": [27, 17], "slope": 0.55},
+   {"kind": "belfry", "name": "Zvonik", "lon": 14.090214, "lat": 46.362337, "turn": 174, "size": [7.5, 6.6], "tower": 52, "top": "onion"},
+   {"kind": "stairs", "name": "99 Stufen", "lon": 14.090031, "lat": 46.3623, "turn": 90, "size": [84, 4.6], "tower": 0, "top": "none"},
+   {"kind": "castle", "name": "Blejski grad", "lon": 14.1008, "lat": 46.3699, "turn": 0, "size": [92, 50], "tower": 0, "top": "none", "ground": 601, "apron": [50, 29], "slope": 2.1},
+   {"kind": "boat", "name": "Pletna", "lon": 14.08985, "lat": 46.36135, "turn": 78, "size": [7, 2], "tower": 0, "top": "none"},
+   {"kind": "boat", "name": "Pletna", "lon": 14.0894, "lat": 46.36115, "turn": 60, "size": [7, 2], "tower": 0, "top": "none"},
+   {"kind": "boat", "name": "Pletna", "lon": 14.0945, "lat": 46.3601, "turn": 150, "size": [7, 2], "tower": 0, "top": "none"}
+  ]
+ },
+ {
+  "id": "dolomiten-sellaronda",
+  "name": "Sellaronda",
+  "region": "Dolomiten, Italien",
+  "theme": "dolomiten",
+  "via": [
+   [
+    11.8786,
+    46.4994
+   ],
+   [
+    11.873,
+    46.519
+   ],
+   [
+    11.875,
+    46.55
+   ],
+   [
+    11.807,
+    46.549
+   ],
+   [
+    11.764,
+    46.5085
+   ]
+  ],
+  "loop": true,
+  "videos": [
+   "UhWuO__byNg",
+   "3wED7BS-BXM"
+  ],
+  "text": "Vier Pässe rund um die Sellagruppe: Campolongo, Grödner Joch, Sellajoch und Pordoi.",
+  "max_grade": 11,
+  "smooth": 70,
+  "landmarks": 2500,
+  "landscape": "tinitaly",
+  "passes": [
+   {"name": "Passo Campolongo\n1875 m", "lon": 11.8732, "lat": 46.5185},
+   {"name": "Passo Gardena\n2121 m", "lon": 11.8070, "lat": 46.5490},
+   {"name": "Passo Sella\n2240 m", "lon": 11.7640, "lat": 46.5085},
+   {"name": "Passo Pordoi\n2239 m", "lon": 11.8130, "lat": 46.4875}
+  ],
+  "sights": [
+   {"kind": "church", "name": "San Vigilio", "lon": 11.854817, "lat": 46.554349, "turn": -14, "size": [32.3, 12.7], "tower": 38, "top": "spire"},
+   {"kind": "church", "name": "Sacro Cuore", "lon": 11.874144, "lat": 46.5485, "turn": 75, "size": [34.6, 20.5], "tower": 0, "top": "none"},
+   {"kind": "belfry", "name": "Glockenturm", "lon": 11.874284, "lat": 46.548611, "turn": 166, "size": [6.7, 5.6], "tower": 34, "top": "spire"},
+   {"kind": "church", "name": "Kirche", "lon": 11.814636, "lat": 46.485914, "turn": 17, "size": [12.0, 5.7], "tower": 18, "top": "spire"},
+   {"kind": "church", "name": "Kirche", "lon": 11.874156, "lat": 46.496952, "turn": 68, "size": [18.9, 17.6], "tower": 22, "top": "spire"},
+   {"kind": "church", "name": "Kapelle", "lon": 11.756753, "lat": 46.508761, "turn": -28, "size": [7.6, 5.2], "tower": 10, "top": "spire"},
+   {"kind": "church", "name": "Santa Tarina", "lon": 11.876864, "lat": 46.546516, "turn": 36, "size": [14.0, 11.1], "tower": 27, "top": "onion"},
+   {"kind": "church", "name": "San Mauriz", "lon": 11.805236, "lat": 46.549514, "turn": -22, "size": [8.2, 5.5], "tower": 10, "top": "spire"}
+  ]
+ },
+ {
+  "id": "ventoux-bedoin",
+  "name": "Mont Ventoux",
+  "region": "Provence, Frankreich",
+  "theme": "provence",
+  "via": [
+   [
+    5.1807,
+    44.1252
+   ],
+   [
+    5.2646,
+    44.124
+   ],
+   [
+    5.2788,
+    44.1734
+   ]
+  ],
+  "videos": ["4wKRAmC6Kco", "WeaG_iGnZ_0"],
+  "text": "Der Riese der Provence ab Bédoin: erst Weinberge, dann der steile Wald, zuletzt sechs Kilometer durch weißen Kalkschutt zum Turm.",
+  "max_grade": 13,
+  "smooth": 70,
+  "landmarks": 3000,
+  "far_min": 130000,
+  "landscape": "ign",
+  "sights": [
+   {"kind": "mast", "name": "Sendeturm", "lon": 5.277777, "lat": 44.173758, "turn": 0, "size": [12.3, 12.0], "tower": 78, "top": "none"},
+   {"kind": "station", "name": "Gipfelstation West", "lon": 5.277901, "lat": 44.173719, "turn": 0, "size": [38.8, 19.9], "tower": 8.6, "top": "none"},
+   {"kind": "station", "name": "Gipfelstation Vorbau", "lon": 5.277779, "lat": 44.173583, "turn": 0, "size": [19.7, 10.6], "tower": 6.4, "top": "none"},
+   {"kind": "station", "name": "Gipfelstation Gang", "lon": 5.278021, "lat": 44.173608, "turn": 0, "size": [19.1, 4.3], "tower": 5.6, "top": "none"},
+   {"kind": "station", "name": "Observatorium", "lon": 5.278393, "lat": 44.173657, "turn": 0, "size": [30.1, 10.1], "tower": 10.4, "top": "none"},
+   {"kind": "station", "name": "Gipfelstation Ost", "lon": 5.278641, "lat": 44.173675, "turn": 0, "size": [37.0, 13.3], "tower": 6.6, "top": "none"},
+   {"kind": "station", "name": "Gipfelstation Hof", "lon": 5.277511, "lat": 44.173583, "turn": 0, "size": [21.0, 8.0], "tower": 5.0, "top": "none"},
+   {"kind": "station", "name": "Auberge", "lon": 5.277118, "lat": 44.173166, "turn": 15, "size": [32.0, 11.8], "tower": 6.4, "top": "none"},
+   {"kind": "relay", "name": "Richtfunkturm", "lon": 5.278979, "lat": 44.1746, "turn": 0, "size": [10.7, 9.3], "tower": 27, "top": "none"},
+   {"kind": "station", "name": "Gipfelstation Nord", "lon": 5.278089, "lat": 44.173834, "turn": 0, "size": [8.3, 5.2], "tower": 4.4, "top": "none"},
+   {"kind": "station", "name": "Verbindungsgang", "lon": 5.278395, "lat": 44.173847, "turn": 90, "size": [21.0, 3.0], "tower": 3.2, "top": "none"},
+   {"kind": "station", "name": "Gipfelstation Mitte", "lon": 5.278173, "lat": 44.173648, "turn": 90, "size": [12.4, 5.0], "tower": 8.0, "top": "none"},
+   {"kind": "church", "name": "Sainte-Croix", "lon": 5.275535, "lat": 44.17311, "turn": 53, "size": [10.6, 7.0], "tower": 0, "top": "none"}
+  ],
+  "passes": [
+   {
+    "name": "Mont Ventoux\n1910 m",
+    "lon": 5.2784,
+    "lat": 44.1733
+   }
+  ]
+ },
+ {
+  "id": "alpe-dhuez",
+  "name": "Alpe d’Huez",
+  "region": "Dauphiné, Frankreich",
+  "theme": "hochalpen",
+  "via": [
+   [
+    6.0335,
+    45.0607
+   ],
+   [
+    6.0554,
+    45.0916
+   ],
+   [
+    6.07,
+    45.0921
+   ]
+  ],
+  "videos": ["hiWuY5iiYko", "r9xiXJW5YY4"],
+  "text": "21 nummerierte Kehren aus dem Tal der Romanche hinauf in das Skidorf auf der Sonnenseite des Oisans.",
+  "max_grade": 14,
+  "smooth": 45,
+  "landmarks": 3000,
+  "landscape": "ign",
+  "bends": [{"word": "VIRAGE", "from": 600, "to": 12800, "skip": [9110], "first": 21, "step": -1, "count": 21}]
+ },
+ {
+  "id": "galibier-valloire",
+  "name": "Col du Galibier",
+  "region": "Savoyen, Frankreich",
+  "theme": "hochalpen",
+  "via": [
+   [
+    6.429,
+    45.166
+   ],
+   [
+    6.4078,
+    45.0641
+   ]
+  ],
+  "videos": ["uKXac_UGEc8", "dnEAXckI4Qs"],
+  "text": "Von Valloire durch das lange Hochtal der Valloirette und über Plan Lachat auf 2642 Meter.",
+  "max_grade": 13,
+  "smooth": 60,
+  "landmarks": 3000,
+  "landscape": "ign",
+  "passes": [
+   {
+    "name": "Col du Galibier\n2642 m",
+    "lon": 6.4078,
+    "lat": 45.0641
+   }
+  ]
+ },
+ {
+  "id": "tourmalet-luz",
+  "name": "Col du Tourmalet",
+  "region": "Pyrenäen, Frankreich",
+  "theme": "pyrenaeen",
+  "via": [
+   [
+    -0.0022,
+    42.8726
+   ],
+   [
+    0.0622,
+    42.8959
+   ],
+   [
+    0.1452,
+    42.9083
+   ]
+  ],
+  "videos": ["iTP5bhSeo40", "sJL0oUP-duw"],
+  "text": "Aus Luz-Saint-Sauveur über Barèges auf den höchsten Straßenpass der französischen Pyrenäen.",
+  "max_grade": 13,
+  "smooth": 60,
+  "landmarks": 3000,
+  "landscape": "ign",
+  "passes": [
+   {
+    "name": "Col du Tourmalet\n2115 m",
+    "lon": 0.1452,
+    "lat": 42.9083
+   }
+  ]
+ },
+ {
+  "id": "furka-grimsel",
+  "name": "Furka und Grimsel",
+  "region": "Wallis und Uri, Schweiz",
+  "theme": "granitalpen",
+  "via": [
+   [
+    8.5,
+    46.5986
+   ],
+   [
+    8.4152,
+    46.5727
+   ],
+   [
+    8.3615,
+    46.5621
+   ],
+   [
+    8.3372,
+    46.5617
+   ]
+  ],
+  "videos": ["krP2c1h9_4A", "mFYoEEIyKww"],
+  "text": "Von Realp auf den Furkapass, am Rhonegletscher vorbei hinunter nach Gletsch und in Kehren auf die Grimsel.",
+  "max_grade": 12,
+  "smooth": 60,
+  "landmarks": 3000,
+  "landscape": "swiss",
+  "passes": [
+   {
+    "name": "Furkapass\n2429 m",
+    "lon": 8.4152,
+    "lat": 46.5727
+   },
+   {
+    "name": "Grimselpass\n2164 m",
+    "lon": 8.3377,
+    "lat": 46.5615
+   }
+  ]
+ },
+ {
+  "id": "gotthard-tremola",
+  "name": "Tremola",
+  "region": "Tessin, Schweiz",
+  "theme": "granitalpen",
+  "profile": "bike",
+  "via": [
+   [
+    8.6085,
+    46.5282
+   ],
+   [
+    8.585,
+    46.5354
+   ],
+   [
+    8.57971,
+    46.5401
+   ],
+   [
+    8.5716,
+    46.5428
+   ],
+   [
+    8.5722,
+    46.5504
+   ],
+   [
+    8.5674,
+    46.5565
+   ],
+   [
+    8.56195,
+    46.55914
+   ]
+  ],
+  "videos": ["JYjEa1wCvgc", "VprMYpE9Wzk"],
+  "tight": true,
+  "text": "Die alte Gotthardstraße aus Granitpflaster: von Airolo in 24 engen Kehren durch das Val Tremola zum Hospiz.",
+  "max_grade": 12,
+  "smooth": 45,
+  "landmarks": 3000,
+  "landscape": "swiss",
+  "setts": true,
+  "passes": [
+   {
+    "name": "Gotthardpass\n2106 m",
+    "lon": 8.5612,
+    "lat": 46.5593
+   }
+  ]
+ },
+ {
+  "id": "amalfi-kueste",
+  "name": "Amalfiküste",
+  "region": "Kampanien, Italien",
+  "theme": "amalfi",
+  "via": [[14.48752, 40.63053], [14.5378, 40.6121], [14.5745, 40.6178], [14.6025, 40.6338], [14.6425, 40.6492], [14.683, 40.6385], [14.727, 40.6708]],
+  "videos": [
+   "mrie7Fpm9uY",
+   "1UxoHtG2qas"
+  ],
+  "text": "Die SS163 am Meer: von Positano an Kalkwänden und Zitronenterrassen entlang über Praiano, den Fjord von Furore und Amalfi bis Vietri sul Mare.",
+  "max_grade": 12,
+  "smooth": 80,
+  "landmarks": 2000,
+  "landscape": "tinitaly",
+  "hug": true,
+  "sea": true,
+  "sights": [
+   {
+    "kind": "dome",
+    "name": "Santa Maria Assunta",
+    "lon": 14.48702,
+    "lat": 40.62833,
+    "turn": 20,
+    "size": [
+     24,
+     12
+    ],
+    "tower": 22,
+    "top": "none"
+   },
+   {
+    "kind": "dome",
+    "name": "San Gennaro",
+    "lon": 14.5227,
+    "lat": 40.61211,
+    "turn": 35,
+    "size": [
+     20,
+     11
+    ],
+    "tower": 19,
+    "top": "none"
+   },
+   {
+    "kind": "dome",
+    "name": "Sant’Andrea",
+    "lon": 14.60262,
+    "lat": 40.63446,
+    "turn": 95,
+    "size": [
+     30,
+     15
+    ],
+    "tower": 34,
+    "top": "none"
+   },
+   {
+    "kind": "dome",
+    "name": "Santa Maria Maddalena",
+    "lon": 14.60993,
+    "lat": 40.6359,
+    "turn": -30,
+    "size": [
+     24,
+     12
+    ],
+    "tower": 26,
+    "top": "none"
+   },
+   {
+    "kind": "dome",
+    "name": "Santa Maria a Mare",
+    "lon": 14.64099,
+    "lat": 40.65008,
+    "turn": 10,
+    "size": [
+     24,
+     12
+    ],
+    "tower": 24,
+    "top": "none"
+   },
+   {
+    "kind": "dome",
+    "name": "San Giovanni Battista",
+    "lon": 14.72848,
+    "lat": 40.67055,
+    "turn": 110,
+    "size": [
+     24,
+     12
+    ],
+    "tower": 28,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre a Mare",
+    "lon": 14.52236,
+    "lat": 40.60912,
+    "turn": 0,
+    "size": [
+     9,
+     9
+    ],
+    "tower": 13,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre di Marina di Praia",
+    "lon": 14.53799,
+    "lat": 40.61125,
+    "turn": 0,
+    "size": [
+     8,
+     8
+    ],
+    "tower": 11,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre di Capo di Conca",
+    "lon": 14.57298,
+    "lat": 40.61238,
+    "turn": 0,
+    "size": [
+     11,
+     11
+    ],
+    "tower": 15,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre Saracena",
+    "lon": 14.60696,
+    "lat": 40.63293,
+    "turn": 0,
+    "size": [
+     9,
+     9
+    ],
+    "tower": 13,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre La Cerniola",
+    "lon": 14.69557,
+    "lat": 40.63737,
+    "turn": 0,
+    "size": [
+     9,
+     9
+    ],
+    "tower": 12,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre di Cetara",
+    "lon": 14.70347,
+    "lat": 40.647,
+    "turn": 0,
+    "size": [
+     10,
+     10
+    ],
+    "tower": 14,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 1",
+    "lon": 14.50089,
+    "lat": 40.62447,
+    "turn": 31,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 2",
+    "lon": 14.52101,
+    "lat": 40.61627,
+    "turn": -12,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 3",
+    "lon": 14.52993,
+    "lat": 40.6086,
+    "turn": -47,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 4",
+    "lon": 14.57486,
+    "lat": 40.61458,
+    "turn": -24,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 5",
+    "lon": 14.60448,
+    "lat": 40.63382,
+    "turn": 37,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 6",
+    "lon": 14.62884,
+    "lat": 40.64943,
+    "turn": 0,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 7",
+    "lon": 14.64253,
+    "lat": 40.64884,
+    "turn": 111,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 8",
+    "lon": 14.66461,
+    "lat": 40.64017,
+    "turn": 6,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 9",
+    "lon": 14.67602,
+    "lat": 40.63753,
+    "turn": -1,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 10",
+    "lon": 14.68951,
+    "lat": 40.63475,
+    "turn": -17,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 11",
+    "lon": 14.69609,
+    "lat": 40.6409,
+    "turn": 36,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 12",
+    "lon": 14.70341,
+    "lat": 40.64738,
+    "turn": -48,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 13",
+    "lon": 14.71294,
+    "lat": 40.66553,
+    "turn": -19,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   },
+   {
+    "kind": "lemons",
+    "name": "Zitronengarten 14",
+    "lon": 14.72826,
+    "lat": 40.67227,
+    "turn": 110,
+    "size": [
+     30,
+     14
+    ],
+    "tower": 3,
+    "top": "none"
+   }
+  ],
+  "gorges": [
+   [
+    9328,
+    9372
+   ]
+  ],
+  "near_min": 9000
+ },
+ {
+  "id": "costabrava-tossa",
+  "name": "Costa Brava",
+  "region": "Katalonien, Spanien",
+  "theme": "costabrava",
+  "via": [
+   [
+    2.9318,
+    41.7232
+   ],
+   [
+    2.9775,
+    41.7525
+   ],
+   [
+    3.0245,
+    41.7825
+   ]
+  ],
+  "videos": [
+   "Q_4YefO6sao",
+   "UCRHBNGh0PU"
+  ],
+  "text": "Die GI-682 von Tossa de Mar nach Sant Feliu de Guíxols: Kurve um Kurve über rötlichen Granit, durch Pinien und Korkeichen und an türkisen Buchten entlang.",
+  "max_grade": 12,
+  "smooth": 80,
+  "landmarks": 2000,
+  "landscape": "spain",
+  "hug": true,
+  "sea": true,
+  "sights": [
+   {
+    "kind": "watchtower",
+    "name": "Torre de la Vila 1",
+    "lon": 2.93437,
+    "lat": 41.71723,
+    "turn": 0,
+    "size": [
+     8,
+     8
+    ],
+    "tower": 13,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre de Joanàs",
+    "lon": 2.93395,
+    "lat": 41.71722,
+    "turn": 0,
+    "size": [
+     8,
+     8
+    ],
+    "tower": 13,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre de la Vila 2",
+    "lon": 2.93353,
+    "lat": 41.7171,
+    "turn": 0,
+    "size": [
+     8,
+     8
+    ],
+    "tower": 13,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre de la Vila 3",
+    "lon": 2.93311,
+    "lat": 41.71711,
+    "turn": 0,
+    "size": [
+     8,
+     8
+    ],
+    "tower": 13,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre de les Hores",
+    "lon": 2.93259,
+    "lat": 41.71694,
+    "turn": 0,
+    "size": [
+     8,
+     8
+    ],
+    "tower": 13,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre de la Vila 4",
+    "lon": 2.93251,
+    "lat": 41.71657,
+    "turn": 0,
+    "size": [
+     8,
+     8
+    ],
+    "tower": 13,
+    "top": "none"
+   },
+   {
+    "kind": "watchtower",
+    "name": "Torre del Codolar",
+    "lon": 2.93261,
+    "lat": 41.71621,
+    "turn": 0,
+    "size": [
+     8,
+     8
+    ],
+    "tower": 13,
+    "top": "none"
+   },
+   {
+    "kind": "rampart",
+    "name": "Stadtmauer 1",
+    "lon": 2.93416,
+    "lat": 41.71722,
+    "turn": 178,
+    "size": [
+     35,
+     2
+    ],
+    "tower": 7,
+    "top": "none"
+   },
+   {
+    "kind": "rampart",
+    "name": "Stadtmauer 2",
+    "lon": 2.93374,
+    "lat": 41.71716,
+    "turn": 159,
+    "size": [
+     37,
+     2
+    ],
+    "tower": 7,
+    "top": "none"
+   },
+   {
+    "kind": "rampart",
+    "name": "Stadtmauer 3",
+    "lon": 2.93332,
+    "lat": 41.71711,
+    "turn": -178,
+    "size": [
+     35,
+     2
+    ],
+    "tower": 7,
+    "top": "none"
+   },
+   {
+    "kind": "rampart",
+    "name": "Stadtmauer 4",
+    "lon": 2.93285,
+    "lat": 41.71702,
+    "turn": 156,
+    "size": [
+     47,
+     2
+    ],
+    "tower": 7,
+    "top": "none"
+   },
+   {
+    "kind": "rampart",
+    "name": "Stadtmauer 5",
+    "lon": 2.93255,
+    "lat": 41.71675,
+    "turn": 99,
+    "size": [
+     41,
+     2
+    ],
+    "tower": 7,
+    "top": "none"
+   },
+   {
+    "kind": "rampart",
+    "name": "Stadtmauer 6",
+    "lon": 2.93256,
+    "lat": 41.71639,
+    "turn": 78,
+    "size": [
+     41,
+     2
+    ],
+    "tower": 7,
+    "top": "none"
+   },
+   {
+    "kind": "rampart",
+    "name": "Stadtmauer 7",
+    "lon": 2.93329,
+    "lat": 41.71618,
+    "turn": 3,
+    "size": [
+     113,
+     2
+    ],
+    "tower": 7,
+    "top": "none"
+   },
+   {
+    "kind": "beacon",
+    "name": "Far de Tossa",
+    "lon": 2.93401,
+    "lat": 41.71562,
+    "turn": 0,
+    "size": [
+     14,
+     9
+    ],
+    "tower": 11,
+    "top": "none"
+   },
+   {
+    "kind": "church",
+    "name": "Monestir de Sant Feliu",
+    "lon": 3.02649,
+    "lat": 41.7799,
+    "turn": 0,
+    "size": [
+     34,
+     16
+    ],
+    "tower": 22,
+    "top": "none"
+   },
+   {
+    "kind": "church",
+    "name": "Ermita de Sant Elm",
+    "lon": 3.02741,
+    "lat": 41.77465,
+    "turn": 0,
+    "size": [
+     14,
+     8
+    ],
+    "tower": 10,
+    "top": "none"
+   }
+  ]
+ },
+ {
+  "id": "norwegen-trollstigen",
+  "name": "Trollstigen",
+  "region": "Møre og Romsdal, Norwegen",
+  "theme": "romsdal",
+  "via": [
+   [
+    7.6872,
+    62.5662
+   ],
+   [
+    7.6725,
+    62.464
+   ],
+   [
+    7.6574,
+    62.4324
+   ]
+  ],
+  "videos": [
+   "UBlObYKVCC8",
+   "T1n_3kZ_ods"
+  ],
+  "text": "Von Åndalsnes durchs Isterdalen und über elf Kehren am Stigfossen vorbei hinauf zur Passhöhe.",
+  "max_grade": 12,
+  "smooth": 40,
+  "landmarks": 2500,
+  "landscape": "tiles",
+  "hug": true,
+  "sea": true,
+  "flat_rivers": 370,
+  "widths": {
+   "Stigfossen": 6
+  },
+  "passes": [
+   {
+    "name": "Trollstigen\n858 m",
+    "lon": 7.6574,
+    "lat": 62.4324
+   }
+  ],
+  "sights": [
+   {
+    "kind": "troll",
+    "name": "Troll-Warnschild",
+    "lon": 7.669513,
+    "lat": 62.480742,
+    "turn": 173,
+    "size": [
+     1.4,
+     0.1
+    ],
+    "tower": 1.9,
+    "top": "none"
+   },
+   {
+    "kind": "platform",
+    "name": "Utsiktsplattform",
+    "lon": 7.667308,
+    "lat": 62.456996,
+    "turn": -6.0,
+    "size": [
+     12,
+     3.6
+    ],
+    "tower": 0,
+    "top": "none"
+   }
+  ]
+ },
+ {
+  "id": "schottland-bealach",
+  "name": "Bealach na Bà",
+  "region": "Wester Ross, Schottland",
+  "theme": "highlands",
+  "via": [
+   [
+    -5.603,
+    57.4187
+   ],
+   [
+    -5.6287,
+    57.408
+   ],
+   [
+    -5.7328,
+    57.4301
+   ],
+   [
+    -5.814,
+    57.4334
+   ]
+  ],
+  "passes": [
+   {
+    "name": "Bealach na Bà\n626 m",
+    "lon": -5.7061,
+    "lat": 57.4164
+   }
+  ],
+  "videos": [
+   "XjGpW0TGo20",
+   "VVJOqjv2PcA"
+  ],
+  "text": "Einspurig von Tornapress über den Pass der Rinder hinunter nach Applecross, mit Blick auf Skye und Raasay.",
+  "widen": 1.5,
+  "max_grade": 19,
+  "smooth": 35,
+  "landmarks": 2500,
+  "landscape": "tiles",
+  "hug": true,
+  "sea": true,
+  "shore": 0.45
+ },
+ {
+  "id": "teneriffa-teide",
+  "name": "Teide: Vilaflor – El Portillo",
+  "region": "Teneriffa, Spanien",
+  "theme": "teide",
+  "via": [
+   [
+    -16.6367,
+    28.158
+   ],
+   [
+    -16.678,
+    28.2141
+   ],
+   [
+    -16.6281,
+    28.2222
+   ],
+   [
+    -16.6259,
+    28.2546
+   ],
+   [
+    -16.5656,
+    28.3059
+   ]
+  ],
+  "passes": [
+   {
+    "name": "Boca de Tauce\n2.055 m",
+    "lon": -16.6781,
+    "lat": 28.2142
+   }
+  ],
+  "videos": [
+   "EvV6zXdg2iA",
+   "5X8MSMXJeO4"
+  ],
+  "text": "Durch den Kiefernwald über dem Wolkenmeer in die Cañadas und am Teide vorbei bis El Portillo.",
+  "max_grade": 11,
+  "smooth": 70,
+  "landmarks": 4000,
+  "landscape": "canarias",
+  "far_min": 90000,
+  "dry": true,
+  "sights": [
+   {
+    "kind": "roque",
+    "name": "Roque Cinchado",
+    "lon": -16.63181,
+    "lat": 28.2247,
+    "turn": 20,
+    "size": [
+     10,
+     8.5
+    ],
+    "tower": 27,
+    "top": "onion"
+   },
+   {
+    "kind": "roque",
+    "name": "La Catedral",
+    "lon": -16.63468,
+    "lat": 28.22296,
+    "turn": 110,
+    "size": [
+     62,
+     30
+    ],
+    "tower": 58,
+    "top": "none"
+   },
+   {
+    "kind": "roque",
+    "name": "Roques de García",
+    "lon": -16.6372,
+    "lat": 28.2306,
+    "turn": 70,
+    "size": [
+     34,
+     22
+    ],
+    "tower": 40,
+    "top": "spire"
+   },
+   {
+    "kind": "roque",
+    "name": "Roques de García",
+    "lon": -16.6382,
+    "lat": 28.23,
+    "turn": 40,
+    "size": [
+     24,
+     18
+    ],
+    "tower": 30,
+    "top": "none"
+   },
+   {
+    "kind": "roque",
+    "name": "Roques de García",
+    "lon": -16.6388,
+    "lat": 28.2313,
+    "turn": 80,
+    "size": [
+     28,
+     20
+    ],
+    "tower": 46,
+    "top": "spire"
+   },
+   {
+    "kind": "roque",
+    "name": "Roques de García",
+    "lon": -16.6399,
+    "lat": 28.2318,
+    "turn": 55,
+    "size": [
+     40,
+     24
+    ],
+    "tower": 34,
+    "top": "none"
+   },
+   {
+    "kind": "roque",
+    "name": "Roques Blancos",
+    "lon": -16.63235,
+    "lat": 28.2254,
+    "turn": 60,
+    "size": [
+     16,
+     12
+    ],
+    "tower": 21,
+    "top": "spire"
+   },
+   {
+    "kind": "pylon",
+    "name": "Seilbahn auf den Teide",
+    "lon": -16.62591,
+    "lat": 28.25455,
+    "turn": -126.0,
+    "size": [
+     617,
+     12
+    ],
+    "tower": 10,
+    "top": "none"
+   },
+   {
+    "kind": "pylon",
+    "name": "Seilbahn auf den Teide",
+    "lon": -16.62961,
+    "lat": 28.25906,
+    "turn": -127.4,
+    "size": [
+     486,
+     12
+    ],
+    "tower": 34,
+    "top": "none"
+   },
+   {
+    "kind": "pylon",
+    "name": "Seilbahn auf den Teide",
+    "lon": -16.63262,
+    "lat": 28.26255,
+    "turn": -127.0,
+    "size": [
+     612,
+     12
+    ],
+    "tower": 38,
+    "top": "none"
+   },
+   {
+    "kind": "pylon",
+    "name": "Seilbahn auf den Teide",
+    "lon": -16.63637,
+    "lat": 28.26697,
+    "turn": -127.4,
+    "size": [
+     250,
+     12
+    ],
+    "tower": 40,
+    "top": "none"
+   },
+   {
+    "kind": "pylon",
+    "name": "Seilbahn auf den Teide",
+    "lon": -16.63792,
+    "lat": 28.26877,
+    "turn": -127.6,
+    "size": [
+     158,
+     12
+    ],
+    "tower": 30,
+    "top": "none"
+   }
+  ]
+ },
+ {
+  "id": "stilfserjoch-prad",
+  "name": "Stilfser Joch",
+  "region": "Südtirol, Italien",
+  "theme": "ostalpen",
+  "via": [
+   [10.5899, 46.617],
+   [10.5405, 46.576],
+   [10.5095, 46.5522],
+   [10.4531, 46.5286]
+  ],
+  "videos": ["WNtBSwmMLDk", "IljkyAgb1co"],
+  "tight": true, "widen": 1.75,
+  "text": "Von Prad durch Trafoi auf das Stilfser Joch: 48 nummerierte Kehren unter dem Ortler, die letzten hoch über der Baumgrenze.",
+  "max_grade": 13,
+  "smooth": 45,
+  "landmarks": 3500,
+  "landscape": "tinitaly",
+  "sights": [
+   {"kind": "church", "name": "Pfarrkirche Prad", "lon": 10.589078, "lat": 46.617895, "turn": -54.1, "size": [43.9, 22.5], "tower": 44, "top": "spire"},
+   {"kind": "church", "name": "Kapelle Gomagoi", "lon": 10.54212, "lat": 46.578323, "turn": -85.7, "size": [14.1, 9.5], "tower": 16, "top": "spire"},
+   {"kind": "church", "name": "Mariä Heimsuchung Trafoi", "lon": 10.508356, "lat": 46.549459, "turn": 33.4, "size": [24.9, 14.4], "tower": 34, "top": "spire"},
+   {"kind": "stonechurch", "name": "Santa Maria in Neve", "lon": 10.452669, "lat": 46.528262, "turn": -30.7, "size": [11.9, 7.1], "tower": 0, "top": "none"}
+  ],
+  "passes": [
+   {"name": "Stilfser Joch\n2757 m", "lon": 10.4532, "lat": 46.5286}
+  ],
+  "bends": [
+   {"word": "Kehre", "from": 0, "to": 30000, "first": 48, "step": -1, "count": 48, "skip": [115, 12750]}
+  ]
+ },
+ {
+  "id": "grossglockner-ferleiten",
+  "name": "Großglockner",
+  "region": "Salzburg, Österreich",
+  "theme": "ostalpen",
+  "via": [
+   [12.817, 47.18],
+   [12.8265, 47.12],
+   [12.84105, 47.08046]
+  ],
+  "videos": ["duvhHJbqmTU", "4GZZANaUruo"],
+  "tight": true,
+  "text": "Die Glocknerstraße von Ferleiten: über Almwiesen und durch Schutt zum Fuscher Törl und hinüber zum Hochtor auf 2504 m.",
+  "max_grade": 13,
+  "smooth": 55,
+  "landmarks": 3500,
+  "landscape": "tiles",
+  "sights": [
+   {"kind": "church", "name": "Hubertuskapelle", "lon": 12.81514, "lat": 47.169376, "turn": 22.5, "size": [6.5, 5.0], "tower": 0, "top": "none"},
+   {"kind": "church", "name": "Ferleitenkapelle", "lon": 12.810474, "lat": 47.168703, "turn": 12.0, "size": [7.3, 5.2], "tower": 0, "top": "none"},
+   {"kind": "stonechurch", "name": "Gedächtniskapelle Fuscher Törl", "lon": 12.823705, "lat": 47.116877, "turn": 135, "size": [9.0, 6.0], "tower": 11, "top": "none"}
+  ],
+  "passes": [
+   {"name": "Fuscher Törl\n2428 m", "lon": 12.82391, "lat": 47.11679},
+   {"name": "Hochtor\n2504 m", "lon": 12.84245, "lat": 47.08095}
+  ],
+  "bends": [
+   {"word": "Kehre", "from": 0, "to": 30000, "first": 1, "step": 1, "count": 17, "skip": [2445, 2705, 5430, 9705, 12735, 12910, 12990, 14555, 16170]}
+  ]
+ },
+ {
+  "id": "dolomiten-dreizinnen",
+  "name": "Drei Zinnen",
+  "region": "Dolomiten, Italien",
+  "theme": "dolomiten",
+  "via": [[12.1372, 46.5405], [12.2035, 46.5563], [12.2958, 46.6119]],
+  "videos": ["pPFPfp0OMVQ", "L8MEjJ3AZdM"],
+  "text": "Von Cortina d’Ampezzo über den Passo Tre Croci und am Misurinasee vorbei zur Auronzohütte unter den Drei Zinnen.",
+  "tight": true,
+  "max_grade": 14,
+  "smooth": 45,
+  "landmarks": 3500,
+  "landscape": "tinitaly",
+  "lean": true,
+  "towers": [
+   {"name": "Westliche Zinne", "lon": 12.297233, "lat": 46.618769, "turn": 0, "apron": [125, 120], "top": 2973, "foot": 2560},
+   {"name": "Große Zinne", "lon": 12.302540, "lat": 46.619438, "turn": 0, "apron": [130, 130], "top": 2999, "foot": 2580},
+   {"name": "Kleine Zinne", "lon": 12.306126, "lat": 46.619391, "turn": 0, "apron": [70, 105], "top": 2857, "foot": 2570}
+  ],
+  "sights": [
+   {"kind": "toll", "name": "Mautstation", "lon": 12.270067, "lat": 46.599825, "turn": -81.3, "size": [3.4, 4.0], "tower": 5, "top": "none"}
+  ],
+  "passes": [
+   {"name": "Passo Tre Croci\n1809 m", "lon": 12.20185, "lat": 46.55702},
+   {"name": "Rifugio Auronzo\n2333 m", "lon": 12.29610, "lat": 46.61220}
+  ]
+ },
+ {
+  "id": "toskana-valdorcia",
+  "name": "Val d’Orcia",
+  "region": "Toskana, Italien",
+  "theme": "toskana",
+  "loop": true,
+  "via": [[11.6735, 43.0769], [11.639577, 43.082805], [11.626357, 43.041891], [11.66941, 43.007897], [11.719233, 42.991627], [11.717076, 43.023811], [11.682775, 43.05881]],
+  "videos": ["Zey5iHbjUrA", "B5TtFSjjrUg"],
+  "text": "Rundfahrt ab Pienza über San Quirico durch die Weizenhügel der Val d’Orcia, an Zypressenalleen, Höfen und der Kapelle von Vitaleta vorbei.",
+  "max_grade": 12,
+  "smooth": 45,
+  "landmarks": 3500,
+  "landscape": "tinitaly",
+  "lean": true,
+  "rows": 800,
+  "widen": 1.5,
+  "drop": ["Campi Elisi (Il Gladiatore)"],
+  "infill": [[120, 1150]], "sights": [
+   {"kind": "stonechurch", "name": "Cappella di Vitaleta", "lon": 11.634361, "lat": 43.070852, "turn": 17, "size": [13.2, 6.8], "tower": 0, "top": "none"},
+   {"kind": "stonechurch", "name": "Dom von Pienza", "lon": 11.678801, "lat": 43.076252, "turn": 102, "size": [38.0, 20.0], "tower": 36, "top": "spire"},
+   {"kind": "stonechurch", "name": "Collegiata von San Quirico", "lon": 11.603074, "lat": 43.060497, "turn": 0, "size": [32.0, 13.0], "tower": 24, "top": "none"},
+   {"kind": "castle", "name": "Rocca di Tentennano", "lon": 11.614204, "lat": 43.009591, "turn": -80, "size": [42.0, 26.0], "tower": 0, "top": "none"}
+  ]
+ },
+ {"id": "kalifornien-bigsur", "name": "Big Sur", "region": "Kalifornien, USA", "theme": "bigsur", "via": [[-121.93704, 36.50386], [-121.9017, 36.372], [-121.8105, 36.2715]], "videos": ["Oli9Lfgjnf8", "KyMy-4J_Xwg"], "text": "Auf dem Highway 1 von den Carmel Highlands nach Süden: über die Bögen der Rocky Creek und der Bixby Bridge, an Point Sur mit seinem Leuchtturm vorbei und durch goldene Hänge über dem Pazifik.", "max_grade": 9, "smooth": 60, "landmarks": 3000, "landscape": "usgs", "ocean": true, "arches": [[-121.90284, 36.37904, -121.90192, 36.37995, 73], [-121.9016, 36.37049, -121.90259, 36.3725, 110]], "sights": [{"kind": "lighthouse", "name": "Point Sur Lighthouse", "lon": -121.90185, "lat": 36.30632, "turn": 0, "size": [20, 10], "tower": 15, "top": "none"}]}
+]
