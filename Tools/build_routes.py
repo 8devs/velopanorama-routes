@@ -210,6 +210,10 @@ def build(R):
     if R.get("landmarks"):  # Wasserfälle, Gipfel und Felswände, die man von der Straße aus sieht, auch weiter weg
         rad = R["landmarks"]
         near += overpass(around(pr, P, rad), f'node(around:{rad},{poly})[waterway=waterfall][name];node(around:{rad},{poly})[natural~"^(peak|cliff|rock)$"][name];node(around:{rad},{poly})[tourism=viewpoint][name];')
+    for e in R.get("sights", []):  # Dome und große Kirchen stehen mitten in der Stadt, auch weiter weg von der Straße als deren Häuser
+        if e["kind"] in ("cathedral", "gothic"):
+            x, z = pr.fwd(e["lon"], e["lat"]); seen_ways = {(q["type"], q["id"]) for q in near}
+            near += [q for q in overpass(around(pr, np.array([[x, z]]), 340), f'way(around:320,{e["lat"]},{e["lon"]})[building];') if (q["type"], q["id"]) not in seen_ways]
     L = landuse(land, pr, size)
     # Meer: zusammenhängende Flächen auf Meereshöhe. Seen: große ebene Flächen im Höhenmodell.
     gy, gx = np.gradient(gaussian_filter(H, 1)); flat = (np.hypot(gx, gy) / cell < .004)
@@ -313,6 +317,7 @@ def build(R):
     if loop: P, el = np.r_[P, P[:1]], np.r_[el, el[:1]]  # letzter Stützpunkt = erster, Länge = Umfang
     up = float(np.clip(np.diff(el), 0, None).sum())
     if R.get("tour"): R["sights"] = churches(near, pr, line, R)
+    if R.get("churches"): R["sights"] = R.get("sights", []) + [c for c in churches(near, pr, line, R | {"onion": False}) if all(math.dist(pr.fwd(c["lon"], c["lat"]), pr.fwd(e["lon"], e["lat"])) > 70 for e in R.get("sights", []))]
     meta = {k: R[k] for k in ("id", "name", "region", "theme", "text", "videos")} | {
         "length": round(len(el[1:]) * STEP), "ascent": round(up), "descent": round(up - (el[-1] - el[0])), "waterLevel": level,
         "origin": [float(pr.lon), float(pr.lat)], "nearSize": size, "farSize": far, "nearN": NEAR, "farN": FAR, "step": STEP,
@@ -325,6 +330,9 @@ def build(R):
         def at(lon, lat): x, z = pr.fwd(lon, lat); return int(np.hypot(P2[:, 0] - x, P2[:, 1] - z).argmin()) * STEP
         meta["arches"] = [sorted([at(a[0], a[1]), at(a[2], a[3])]) + [a[4]] for a in R["arches"]]
     if R.get("rows"): meta["trees"] = tree_rows(pr, np.c_[meta["x"], meta["z"]], R["rows"])
+    if R.get("crops"): meta["crops"] = crops(pr, np.c_[meta["x"], meta["z"]], R["crops"])
+    if R.get("rails"): meta["rails"] = rails(pr, np.c_[meta["x"], meta["z"]], R["rails"])
+    if R.get("turbines"): meta["turbines"] = turbines(pr, np.c_[meta["x"], meta["z"]], R["turbines"])
     folder(R).mkdir(parents=True, exist_ok=True)
     (folder(R) / f"{R['id']}.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
     total = write_terrain(R, H2, F, out)
@@ -332,7 +340,7 @@ def build(R):
     return f"{R['id']:24s} {meta['length']/1000:5.1f} km ↑{up:4.0f} m  max {g.max():4.1f}% min {g.min():5.1f}%  Tunnel {sum(b-a for a,b in meta['tunnels']):4d} m  Häuser {len(B):4d} Orte {len(pois):3d} Klassen {np.bincount(out.ravel(), minlength=10).tolist()} {total/1e6:.1f} MB  Straße auf Wasser {(out[ry, rx]==2).mean():.0%}"
 
 def churches(near, pr, line, R):
-    """Kirchen und Kapellen am Weg aus den Grundrissen in OpenStreetMap. Turm und Haube fehlen dort: Zwiebel in Oberbayern und Tirol, sonst Spitzhelm, Höhe nach Größe der Kirche [eigen]."""
+    """Kirchen und Kapellen am Weg aus den Grundrissen in OpenStreetMap. Turm und Haube fehlen dort: Zwiebel in Oberbayern und Tirol (`onion`), sonst Spitzhelm, Höhe nach Größe der Kirche [eigen]."""
     o = []
     for e in near:
         t = e.get("tags", {})
@@ -344,7 +352,7 @@ def churches(near, pr, line, R):
         u = np.subtract(q[i + 1], q[i]) / L; u = -u if u[0] < 0 else u  # Chor im Osten
         lo, la = pr.inv(*rc.centroid.coords[0]); big = pg.area > 180
         o.append({"kind": "church", "name": t.get("name", "Kirche" if L >= 13 else "Kapelle"), "lon": round(float(lo), 6), "lat": round(float(la), 6), "turn": round(math.degrees(math.atan2(u[1], u[0])), 1), "size": [round(L, 1), round(W, 1)],
-                  "tower": round(min(20 + L * .55, 48)) if big else 16 if L >= 13 else 0, "top": ("onion" if big and float(la) > 46.95 else "spire") if L >= 13 else "none"})
+                  "tower": round(min(20 + L * .55, 48)) if big else 16 if L >= 13 else 0, "top": ("onion" if big and float(la) > 46.95 and R.get("onion", True) else "spire") if L >= 13 else "none"})
     return o
 
 def tours():
@@ -388,6 +396,55 @@ def tree_rows(pr, P, rad):
     for p in o:  # Einzelbaum und Reihe am selben Fleck: nur einmal
         if all(math.hypot(p[0] - a, p[1] - b) > 2.5 for a, b in kept): kept.append(p)
     return kept
+
+def thinned(P, step):
+    """Stützpunkte der Strecke im Abstand von `step` Metern, für Abfragen um die Straße"""
+    return P[::max(int(step / STEP), 1)]
+
+def near_route(pr, P, body, pad):
+    ln = pr.inv(thinned(P, 100)[:, 0], thinned(P, 100)[:, 1]); poly = ",".join(f"{b:.5f},{a:.5f}" for a, b in zip(*ln))
+    return overpass(around(pr, P, pad), body.replace("AROUND", f"around:{pad},{poly}"))
+
+def crops(pr, P, kinds, reach=170):
+    """Weinberge und Felder bis `reach` Meter neben der Straße (`crops`): `vine` aus `landuse=vineyard`; Äcker werden zu `rape` (Raps) oder
+    `asparagus` (Spargeldämme unter Folie). Welcher Acker was trägt, steht nicht in den Kartendaten und ist [eigen]; `asparagus` nur im Ried westlich der Bergstraße."""
+    found = near_route(pr, P, 'way(AROUND)[landuse~"^(vineyard|farmland)$"];relation(AROUND)[landuse=vineyard];', reach); route = LineString(P); zone = route.buffer(reach); o = []
+    for e in found:
+        t = e.get("tags", {})
+        if t.get("landuse") == "vineyard": kind = "vine"
+        else:
+            pick = int(hashlib.sha1(str(e["id"]).encode()).hexdigest(), 16) % 100
+            lon = e["geometry"][0]["lon"] if e.get("geometry") else 180.0
+            kind = "asparagus" if "asparagus" in kinds and (t.get("crop") == "asparagus" or lon < 8.58 and pick < 22) else "rape" if t.get("crop") == "rapeseed" or pick >= 84 else None
+        if kind not in kinds: continue
+        for ring, holes in polys(e, pr):
+            area = Polygon(ring, holes).buffer(0).intersection(zone)
+            for g in getattr(area, "geoms", [area]):
+                if not isinstance(g, Polygon) or g.area < 400: continue
+                q = g.simplify(2.5).exterior.coords[:-1]
+                if len(q) >= 3: o.append({"kind": kind, "ring": [round(float(v), 1) for p in q for v in p]})
+    return o
+
+def rails(pr, P, reach):
+    """Gleise bis `reach` Meter neben der Straße als Linienzüge x, z (ohne Tunnel und Abstellgleise), für Schiene und Zug."""
+    found = near_route(pr, P, 'way(AROUND)[railway~"^(rail|narrow_gauge)$"][!tunnel][!service];', reach); zone = LineString(P).buffer(reach + 250)
+    lines = [LineString(np.c_[pr.fwd([g["lon"] for g in e["geometry"]], [g["lat"] for g in e["geometry"]])]) for e in found if len(e.get("geometry", [])) > 1]
+    if not lines: return []
+    merged = unary_union(lines)
+    merged = shapely.line_merge(merged) if merged.geom_type != "LineString" else merged
+    o = []
+    for l in getattr(merged, "geoms", [merged]):
+        for c in getattr(l.intersection(zone), "geoms", [l.intersection(zone)]):
+            if isinstance(c, LineString) and c.length > 120: o.append([round(float(v), 1) for p in c.simplify(0.6).coords for v in p])
+    return o
+
+def turbines(pr, P, reach):
+    """Windräder bis `reach` Meter neben der Straße: x, z je Anlage."""
+    found = near_route(pr, P, 'node(AROUND)["generator:source"=wind];', reach); o = []
+    for e in found:
+        x, z = pr.fwd(e["lon"], e["lat"])
+        if all(math.hypot(x - a, z - b) > 80 for a, b in zip(o[::2], o[1::2])): o += [round(float(x), 1), round(float(z), 1)]
+    return o
 
 def signs(meta):
     """Ortsschilder an der Straße (traffic_sign=city_limit) mit Name und Streckenmeter. Welches am Ortseingang steht, entscheidet die App (Renderer/Towns.swift)."""
