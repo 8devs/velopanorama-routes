@@ -218,14 +218,15 @@ def raise_towers(H, C, pr, size, towers):
         C[sub] = np.where(H[sub] > old + 4, 5, C[sub])
 
 def vistas(C, pr, size, P, s, views):
-    """Sichtschneisen: Von `from` bis `to` bleibt der Blick auf ein Ziel frei von hohen Bäumen, wie der Park seine Aussichten freihält. `open`: halber Winkel, `reach`: Länge in Metern."""
+    """Sichtschneisen: Von `from` bis `to` bleibt der Blick auf ein Ziel frei von hohen Bäumen, wie der Park seine Aussichten freihält. `open`: halber Winkel, `reach`: Länge in Metern.
+    `houses`: auch bebaute Zellen kennzeichnen, in Landschaften ohne Höhenstufen bleiben Häuser dort einstöckig (World.vista)."""
     n = C.shape[0]; cell = size / n; cc = (np.arange(n) + .5) * cell - size / 2; rng = np.random.default_rng(8); ragged = gaussian_filter(rng.standard_normal((n, n)), 14 / cell); ragged /= ragged.std()
     for v in views:
         x, z = (v["lon"] - pr.lon) * pr.k, -(v["lat"] - pr.lat) * 110574; r, a = v.get("reach", 420), math.radians(v.get("open", 7))
         for m in range(v["from"], v["to"] + 1, 20):
-            p = P[int(np.searchsorted(s, m))]; ix, iz = np.flatnonzero(abs(cc - p[0]) < r), np.flatnonzero(abs(cc - p[1]) < r); X, Z = np.meshgrid(cc[ix] - p[0], cc[iz] - p[1]); sub = np.ix_(iz, ix)
+            p = P[min(int(np.searchsorted(s, m)), len(P) - 1)]; ix, iz = np.flatnonzero(abs(cc - p[0]) < r), np.flatnonzero(abs(cc - p[1]) < r); X, Z = np.meshgrid(cc[ix] - p[0], cc[iz] - p[1]); sub = np.ix_(iz, ix)
             d = np.hypot(X, Z); off = np.abs((np.arctan2(Z, X) - math.atan2(z - p[1], x - p[0]) + math.pi) % (2 * math.pi) - math.pi); on = (d < r * (1 + .12 * ragged[sub])) & (off * d < 5 + d * math.tan(a) * (1 + .25 * ragged[sub])) & (np.cos(off) > 0)
-            c = C[sub]; low = c & 255; C[sub] = np.where(on & np.isin(low, (0, 1, 3, 7)), np.where(low == 1, 0, low) | 17 << 8, c)  # Kronenschluss 1 von 15: Büsche, kaum ein Baum
+            c = C[sub]; low = c & 255; C[sub] = np.where(on & (np.isin(low, (0, 1, 3, 7)) | v.get("houses", False)), np.where(low == 1, 0, low) | 17 << 8, c)  # Kronenschluss 1 von 15: Büsche, kaum ein Baum
 
 def sights(R, pr):
     """Wahrzeichen aus routes.json mit Lage in Metern: Kirchen, Glockentürme, Burg, Boote."""

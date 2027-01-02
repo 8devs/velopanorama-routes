@@ -211,7 +211,7 @@ def build(R):
         rad = R["landmarks"]
         near += overpass(around(pr, P, rad), f'node(around:{rad},{poly})[waterway=waterfall][name];node(around:{rad},{poly})[natural~"^(peak|cliff|rock)$"][name];node(around:{rad},{poly})[tourism=viewpoint][name];')
     for e in R.get("sights", []):  # Dome und große Kirchen stehen mitten in der Stadt, auch weiter weg von der Straße als deren Häuser
-        if e["kind"] in ("cathedral", "gothic"):
+        if e["kind"] in ("wormsdom", "mainzdom", "gothic", "liebfrauen"):
             x, z = pr.fwd(e["lon"], e["lat"]); seen_ways = {(q["type"], q["id"]) for q in near}
             near += [q for q in overpass(around(pr, np.array([[x, z]]), 340), f'way(around:320,{e["lat"]},{e["lon"]})[building];') if (q["type"], q["id"]) not in seen_ways]
     L = landuse(land, pr, size)
@@ -311,6 +311,11 @@ def build(R):
             seen.add(e["id"]); a, b = pr.fwd(e["lon"], e["lat"]); dd = np.hypot(P[:, 0] - a, P[:, 1] - b); i = int(dd.argmin())
             t = e["tags"]; kind = t.get("place") or t.get("tourism") or ("waterfall" if t.get("waterway") == "waterfall" else t.get("natural", "beach"))
             pois.append({"name": t["name"], "kind": kind, "m": int(i * STEP), "off": int(dd[i])})
+    for e in R.get("places", []):  # Ortsteile, die in OpenStreetMap kein eigener Ort am Weg sind, und die Ortseinfahrt der Stadt
+        a, b = pr.fwd(e["lon"], e["lat"]); dd = np.hypot(P[:, 0] - a, P[:, 1] - b); i = int(dd.argmin()); pois.append({"name": e["name"], "kind": "village", "m": int(i * STEP), "off": int(dd[i])})
+    if names := R.get("rename"):  # Aufschrift wie auf der Ortstafel („Mainz-Laubenheim“), als Ortsteil zählt er wie ein Dorf
+        for p in pois:
+            if p["name"] in names and p["kind"] in ("village", "suburb"): p |= {"name": names[p["name"]], "kind": "village"}
     pois.sort(key=lambda p: p["m"])
     def rng(m):
         i = np.flatnonzero(np.diff(np.r_[0, m.astype(int), 0])); return [[int(a * STEP), int(b * STEP)] for a, b in zip(i[::2], i[1::2]) if b - a > 3]
@@ -318,11 +323,14 @@ def build(R):
     up = float(np.clip(np.diff(el), 0, None).sum())
     if R.get("tour"): R["sights"] = churches(near, pr, line, R)
     if R.get("churches"): R["sights"] = R.get("sights", []) + [c for c in churches(near, pr, line, R | {"onion": False}) if all(math.dist(pr.fwd(c["lon"], c["lat"]), pr.fwd(e["lon"], e["lat"])) > 70 for e in R.get("sights", []))]
+    under = []
+    if R.get("underpass"):  # Flachland: Ein kurzer „Tunnel“ ist eine Unterführung unter einer Bahn oder Straße, kein Berg
+        under = [r for r in rng(tun) if r[1] - r[0] <= 80]
     meta = {k: R[k] for k in ("id", "name", "region", "theme", "text", "videos")} | {
         "length": round(len(el[1:]) * STEP), "ascent": round(up), "descent": round(up - (el[-1] - el[0])), "waterLevel": level,
         "origin": [float(pr.lon), float(pr.lat)], "nearSize": size, "farSize": far, "nearN": NEAR, "farN": FAR, "step": STEP,
         "x": [round(v, 2) for v in P[:, 0].tolist()], "z": [round(v, 2) for v in P[:, 1].tolist()], "h": [round(v, 2) for v in el.tolist()],
-        "tunnels": rng(tun), "bridges": rng(bri), "buildings": B, "pois": pois} | ({"loop": True} if loop else {}) | ({"tour": R["tour"]} if R.get("tour") else {})
+        "tunnels": [r for r in rng(tun) if r not in under], "bridges": rng(bri), "buildings": B, "pois": pois} | ({"underpasses": under} if under else {}) | ({"loop": True} if loop else {}) | ({"tour": R["tour"]} if R.get("tour") else {})
     if boards := signs(meta): meta["signs"] = boards
     meta |= extra_boards(R, meta)
     if R.get("arches"):  # Betonbogenbrücken: Lage auf der Straße in Streckenmetern
@@ -333,6 +341,8 @@ def build(R):
     if R.get("crops"): meta["crops"] = crops(pr, np.c_[meta["x"], meta["z"]], R["crops"])
     if R.get("rails"): meta["rails"] = rails(pr, np.c_[meta["x"], meta["z"]], R["rails"])
     if R.get("turbines"): meta["turbines"] = turbines(pr, np.c_[meta["x"], meta["z"]], R["turbines"])
+    if s := R.get("redsoil"):  # Steillagen mit rotem Boden: Achse von–nach (Länge, Breite) und Halbmesser in Metern
+        (ax, az), (bx, bz) = pr.fwd(*s["from"]), pr.fwd(*s["to"]); meta["redSoil"] = [round(float(v), 1) for v in (ax, az, bx, bz, s["radius"])]
     folder(R).mkdir(parents=True, exist_ok=True)
     (folder(R) / f"{R['id']}.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
     total = write_terrain(R, H2, F, out)
